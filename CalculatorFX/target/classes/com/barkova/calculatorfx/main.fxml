@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.barkova.calculatorfx.controllers.MainController">
+   <children>
+      <Label layoutX="43.0" layoutY="40.0" text="a" />
+      <Label fx:id="labelSym" layoutX="41.0" layoutY="104.0" text=" " />
+      <Label layoutX="43.0" layoutY="215.0" text="=" />
+      <TextField fx:id="textFieldDate1" layoutX="43.0" layoutY="71.0" />
+      <TextField fx:id="textFieldDate2" layoutX="43.0" layoutY="167.0" />
+      <TextField fx:id="textFieldResult" layoutX="43.0" layoutY="254.0" />
+      <Label layoutX="43.0" layoutY="134.0" text="b" />
+      <Button layoutX="335.0" layoutY="71.0" mnemonicParsing="false" onAction="#buttonPlus" text="+" />
+      <Button layoutX="335.0" layoutY="130.0" mnemonicParsing="false" onAction="#buttonMin" text="-" />
+      <Button layoutX="335.0" layoutY="188.0" mnemonicParsing="false" onAction="#buttonDiv" text="/" />
+      <Button layoutX="335.0" layoutY="242.0" mnemonicParsing="false" onAction="#buttonMulty" text="*" />
+   </children>
+</AnchorPane>
